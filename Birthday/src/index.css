@@ -1,0 +1,14 @@
+@import "tailwindcss";
+
+html,
+body,
+#root {
+  height: 100%;
+}
+
+
+
+body {
+  background-color: #fff1f2; /* fallback */
+  color: #1f2937;
+}
