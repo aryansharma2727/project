@@ -22,3 +22,6 @@ yarn-error.log*
 
 # Coverage
 coverage/
+# exclude large media from Birthday
+Birthday/public/gallery/videos/
+Birthday/FULL DSA/
